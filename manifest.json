@@ -1,0 +1,169 @@
+{
+  "id": "/",
+  "name": "VOLEY LAB PRO v29.5 — Preparación Física, RSImod & Rangos",
+  "short_name": "VoleyLabPro",
+  "description": "VOLEY LAB PRO v29.5 — Migración Automática de Ejercicios, Guías Técnicas Paso a Paso, Derivados Halterofilia, Fuerza Bilateral, MRHT, HSR >70% 1RM y PWA Offline.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "tabbed",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#060a13",
+  "theme_color": "#060a13",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": [
+    "sports",
+    "fitness",
+    "health"
+  ],
+  "edge_side_panel": {
+    "preferred_width": 420
+  },
+  "note_taking": {
+    "new_note_url": "/?tab=bitacora&new_note=1"
+  },
+  "share_target": {
+    "action": "/?tab=bitacora",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "widgets": [
+    {
+      "name": "VOLEY LAB PRO — Estado Físico",
+      "short_name": "VoleyLab",
+      "description": "Resumen rápido de tu rango físico, salto vertical y carga semanal UA.",
+      "tag": "voleylab-status-widget",
+      "template": "voleylab-card",
+      "ms_ac_template": "./widgets/template.json",
+      "data": "./widgets/data.json",
+      "type": "application/json",
+      "screenshots": [
+        {
+          "src": "./screenshots/screenshot-mobile.png",
+          "sizes": "720x1280",
+          "label": "Widget de estado físico VOLEY LAB PRO"
+        }
+      ],
+      "icons": [
+        {
+          "src": "./icons/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ],
+      "auth": false,
+      "update": 86400
+    }
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/screenshot-mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Evaluación Física Sin Pesas y Rutina 12 Semanas"
+    },
+    {
+      "src": "./screenshots/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Panel Completo VOLEY LAB PRO — Rangos Liga Pro y Bitácora UA"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tests Físicos Sin Pesas",
+      "short_name": "Tests Físicos",
+      "description": "Ingresa tus estadísticas actuales en los 5 pilares físicos",
+      "url": "/?tab=evaluacion",
+      "icons": [
+        {
+          "src": "./icons/icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Mi Rutina 12 Semanas",
+      "short_name": "Rutina",
+      "description": "Accede a tu rutina periodizada personalizada",
+      "url": "/?tab=rutina",
+      "icons": [
+        {
+          "src": "./icons/icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "iarc_rating_id": "e58c174a-81d2-5c3c-32cc-34b8de4a52e9",
+  "scope_extensions": [
+    {
+      "origin": "https://glittering-daffodil-acdf1e.netlify.app"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/?tab=perfil",
+      "accept": {
+        "application/json": [
+          ".json"
+        ]
+      }
+    }
+  ],
+  "launch_handler": {
+    "client_mode": [
+      "focus-existing",
+      "auto"
+    ]
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+voleylab",
+      "url": "/?action=%s"
+    }
+  ],
+  "tab_strip": {
+    "home_tab": {
+      "url": "/"
+    },
+    "new_tab_button": {
+      "url": "/?tab=rutina"
+    }
+  }
+}
